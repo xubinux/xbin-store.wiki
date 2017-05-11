@@ -1,5 +1,7 @@
 ## 本机
 
+> 注:2017-05-11 增加 Docker plugin 如不使用 Docker 在进行 install 时请注释除 Common 和 Api 工程 pom 文件中的 docker-maven-plugin 
+
 * Maven3.2.5
 * nexus-2.2
 * IntelliJ IDEA 2017.1
