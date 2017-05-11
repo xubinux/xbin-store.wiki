@@ -2,6 +2,12 @@
 
 > 注:2017-05-11 增加 Docker plugin 如不使用 Docker 在进行 install 时请注释除 Common 和 Api 工程 pom 文件中的 docker-maven-plugin 
 
+> 配置被覆盖问题:
+>
+> 复制一份`application.yml` 改名 `application-dev.yml` 
+>
+>启动时增加参数 `--spring.profiles.active=dev` 以后我会更新`application.yml`此文件会更新配置, Pull 代码后请查看变化。
+
 * Maven3.2.5
 * nexus-2.2
 * IntelliJ IDEA 2017.1
