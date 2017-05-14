@@ -8,4 +8,4 @@
 * OSChina 地址 : http://git.oschina.net/binu/xbin-store
 * Coding 地址 : https://coding.net/u/xubinux/p/xbin-store/git
 
-[Tutorial (Not Use Docker)](https://github.com/xubinux/xbin-store/wiki/Tutorial (Not Use Docker))
+[Tutorial (Not Use Docker)](https://github.com/xubinux/xbin-store/wiki/Tutorial-(Not-Use-Docker))
